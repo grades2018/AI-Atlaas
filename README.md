@@ -116,6 +116,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [PopAi](https://www.popai.pro/)  
    A powerful AI tool that boosts productivity!Besides instant answers, explore search engine integration, PDF reading, Powerpoint generation and more!
 
+- [ReMynd](https://remyndai.com/)  
+   macOS app that gives your computer local photographic memory for you and your AI agents, with local audio transcription and MCP support.
+
 - [Magical AI](https://www.getmagical.com/ai)  
    Auto-draft messages in 1-click, anywhere you have conversations. No annoying AI-training required.
 
